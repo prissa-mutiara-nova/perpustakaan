@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Panel Admin - E-Perpus</title>
+    <link rel="stylesheet" href="../style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+
+ <div class="admin-header">
+    <h2>Panel Kontrol Admin</h2>
+    <button onclick="hapusSemuaRiwayat()" class="btn-close-admin" style="background-color: #ef4444;">
+        <i class="fas fa-trash-alt"></i> Kosongkan Semua Riwayat
+    </button>
+</div>
+
+    <nav>
+        <div class="nav-container">
+            <div class="logo"><i class="fas fa-book-reader"></i> E-<span>Perpus</span> Admin</div>
+            <div class="menu">
+                <a href="../index.html" class="btn-admin-nav" style="text-decoration: none;">Kembali ke Beranda</a>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <section id="admin-panel" class="admin-section">
+            <div class="admin-header">
+                <h2><i class="fas fa-lock"></i> Panel Kendali Admin</h2>
+            </div>
+            
+            <div class="admin-stats">
+                <div class="stat-card">
+                    <h4 id="total-pinjam">0</h4>
+                    <p>Total Dipinjam</p>
+                </div>
+                <div class="stat-card">
+                    <h4 id="total-kembali">0</h4>
+                    <p>Total Kembali</p>
+                </div>
+            </div>
+
+            <div class="admin-search">
+                <input type="text" id="searchSiswa" onkeyup="filterAdmin()" placeholder="Cari nama siswa atau kelas...">
+            </div>
+
+            <div class="table-container">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Siswa</th>
+                            <th>Buku</th>
+                            <th>Kelas</th>
+                            <th>Status</th>
+                            <th>Hapus</th>
+                        </tr>
+                    </thead>
+                    <tbody id="admin-history-body"></tbody>
+                </table>
+            </div>
+        </section>
+    </main>
+
+    <script src="../script.js"></script>
+</body>
+</html>
